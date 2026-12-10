@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="TechToysApp/TechToysApp.csproj" />
+  <Project Path="TechToysDomain/TechToysDomain.csproj" />
+  <Project Path="TechToysRepository/TechToysRepository.csproj" />
+  <Project Path="TechToysService/TechToysService.csproj" />
+  <Project Path="TechToysTest/TechToysTest.csproj" />
+</Solution>
